@@ -1,0 +1,5 @@
+{
+  "bigram_val_perplexity": 28.99092674255371,
+  "transformer_val_perplexity": 8.286967277526855,
+  "perplexity_reduction_pct": 71.41530744733659
+}
